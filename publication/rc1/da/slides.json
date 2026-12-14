@@ -1,0 +1,200 @@
+{
+  "title": "Mission Framework V2",
+  "role": "02 / Normativt semantisk fundament",
+  "status": "V2 RC1 – forskningskandidat",
+  "color": "#365ABB",
+  "accent": "#A8BAFF",
+  "tagline": "Fra behov til værdi",
+  "source": "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/README.md",
+  "sources": [
+    [
+      "Mission Framework Foundation",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/README.md"
+    ],
+    [
+      "Canonical glossary",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/GLOSSARY.md"
+    ],
+    [
+      "Reality Model",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/docs/REALITY_MODEL.md"
+    ],
+    [
+      "Evidence Model",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/docs/EVIDENCE_MODEL.md"
+    ],
+    [
+      "Framework Findings",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/docs/FRAMEWORK_FINDINGS.md"
+    ],
+    [
+      "Mission Core admission",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/docs/MISSION_CORE_ADMISSION.md"
+    ],
+    [
+      "Behavioural preamble",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/docs/operational/AI-BEHAVIOURAL-PREAMBLE.md"
+    ],
+    [
+      "Operational preamble",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/docs/operational/OP-001-Mission-Operational-Preamble.md"
+    ],
+    [
+      "Capacity-adapted participation — research proposal",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/CAPACITY_ADAPTED_PARTICIPATION_01.md"
+    ],
+    [
+      "Neuroinclusion and youth capabilities — research proposal",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/NEUROINCLUSION_YOUTH_CAPABILITIES_01.md"
+    ],
+    [
+      "VIVE: Handicap og beskæftigelse 2025 (1. december 2026)",
+      "https://www.vive.dk/da/udgivelser/handicap-og-beskaeftigelse-2025-qz552dnz/"
+    ],
+    [
+      "Borger.dk: Hvem kan få fleksjob?",
+      "https://www.borger.dk/arbejde-dagpenge-ferie/Fleksjob-loentilskud-for-foertidspensionister-revalidering/hvem-kan-faa-fleksjob"
+    ],
+    [
+      "Borger.dk: Sygedagpenge, hvis du er lønmodtager",
+      "https://www.borger.dk/arbejde-dagpenge-ferie/Dagpenge-kontanthjaelp-og-sygedagpenge/sygedagpenge/sygedagpenge-hvis-du-er-loenmodtager"
+    ],
+    [
+      "STAR: Handicapkompenserende ordninger",
+      "https://star.dk/da/indsatser/handicapomraadet/handicapkompenserende-ordninger"
+    ],
+    [
+      "Børne- og Undervisningsministeriet: Introduktion til AMU og individuel kompetencevurdering",
+      "https://uvm.dk/uddannelse-til-voksne/arbejdsmarkedsuddannelser/hvad-og-hvor/introduktion-til-amu/"
+    ]
+  ],
+  "deck": [
+    [
+      "V2: ansvarligt samarbejde",
+      "Fra behov til værdi",
+      [
+        [
+          "Formål",
+          "Legitime behov og deltagerens egne mål."
+        ],
+        [
+          "Fælles forståelse",
+          "Evidens, usikkerhed, kontekst og korrektion."
+        ],
+        [
+          "Virkelighed",
+          "Observer resultatet uafhængigt."
+        ]
+      ]
+    ],
+    [
+      "Danske muligheder",
+      "Midlertidig eller varig begrænsning er ikke mangel på værdi",
+      [
+        [
+          "Mål",
+          "Personen vælger arbejde, læring eller anden udfoldelse."
+        ],
+        [
+          "Støtte",
+          "AI og omgivelser tilpasses tid, energi og adgang."
+        ],
+        [
+          "Frihed",
+          "Retten til afvisning, pause og nødvendig støtte."
+        ]
+      ]
+    ],
+    [
+      "Danmark: muligheder og rammer",
+      "Kilder: VIVE 2025, borger.dk, STAR og Undervisningsministeriet",
+      [
+        [
+          "Beskæftigelsesgab",
+          "57 % med handicap mod 85 % uden i 2025 (VIVE); ikke AI-effekt."
+        ],
+        [
+          "Eksisterende tilbud",
+          "Deltid, fleksjob, hjælpemidler, personlig assistance og AMU."
+        ],
+        [
+          "Individuel afklaring",
+          "Midlertidige og varige forhold adskilles; ingen automatisk visitation."
+        ]
+      ]
+    ],
+    [
+      "Reel autoritet, ikke et klik",
+      "Rettigheder er uafhængige af produktivitet",
+      [
+        [
+          "Indflydelse",
+          "Personen kan ændre mål og plan."
+        ],
+        [
+          "Valg",
+          "Forstå alternativer og konsekvenser."
+        ],
+        [
+          "Korrektion",
+          "Klage, afvisning og ophør skal være mulige."
+        ]
+      ]
+    ],
+    [
+      "Evidens kan udfordres",
+      "Virkeligheden er vigtigere end enighed",
+      [
+        [
+          "Observation",
+          "Kilde, tid, forhold og begrænsninger."
+        ],
+        [
+          "Udsagn",
+          "Integritet er ikke sandhed; bevar uenighed."
+        ],
+        [
+          "Resultat",
+          "Adskil rapporteret og observeret virkning."
+        ]
+      ]
+    ],
+    [
+      "Fra forskning til semantik",
+      "Ingen stille ændring af kanoniske begreber",
+      [
+        [
+          "CI",
+          "Afprøver mekanismer mod alternativer."
+        ],
+        [
+          "Framework",
+          "Vurderer Findings og kompatibilitet."
+        ],
+        [
+          "Platform",
+          "Returnerer empiriske observationer, også fejl."
+        ]
+      ]
+    ],
+    [
+      "RC1: beslutningsgrænser",
+      "Foundation v1.0 forbliver kanonisk",
+      [
+        [
+          "Kandidater",
+          "Reel indflydelse, delegation og virkelighedsfeedback."
+        ],
+        [
+          "Evidens",
+          "Uafhængige tests, rettigheder og konsekvensvurdering."
+        ],
+        [
+          "Optagelse",
+          "Godkend, revider, afvis eller afvent i governance."
+        ]
+      ]
+    ]
+  ],
+  "language": "da"
+}
