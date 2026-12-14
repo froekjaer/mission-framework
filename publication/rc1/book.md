@@ -1,17 +1,34 @@
-# Mission Framework
-## From need to value
+# Mission Framework V2
+## Semantic foundations for accountable human–AI collaboration
 
-**Foundation v1.0 reading edition · V2 RC1 research direction · 14 December 2026**
+**V2 RC1 — public research-candidate reading edition · 14 December 2026**
 
-This volume introduces the semantic and governance foundation of the Collaborative Intelligence programme. Foundation v1.0 remains authoritative. The V2 RC1 research candidate does not amend it. The full canonical source set and existing publication remain available from the repository and the publication hub.
+V2 applies the semantic foundation to accountable human–AI collaboration. The proposed research architecture separates CI research from Mission Framework normative semantics and Platform implementation. The candidate questions below define what must be challenged, measured and, only if justified, admitted. RC1 • Candidate semantic direction. Foundation v1.0 remains canonical until formal admission. The frozen RC1 manuscript and private review records remain separate; this is a public editorial interpretation.
 
-# 1. The mission comes first
+# 1. V2: the semantic agenda
+
+V2 treats the collaborative episode as a research unit: a bounded assignment with purpose, participants, roles, initial knowledge and authority, a sequence of contributions, external state and independent appraisal. Completion, refusal and failure remain observable. This research construct does not silently amend the canonical Mission or Mission Loop definitions.
+
+Six mechanisms connect the research to semantics: differentiated competence, shared grounding, independent challenge, reciprocal learning, effective authority, and reality feedback. The framework must permit disagreement, uncertainty, revisions and meaningful human participation without treating fluent AI output or consensus as truth. The existing behavioural and operational preambles are normative guidance, not evidence that humans and AI have fixed cognitive specialisations.
+
+| V2 candidate question | Required evidence or disposition |
+|---|---|
+| Meaningful human control | Test actual agenda influence, informed refusal, correction, exit and access to alternatives; do not infer control from a click. |
+| Contestable evidence | Record contradictory accounts, provenance, timing and limits; distinguish integrity from truth and provide an appeal route. |
+| Reality feedback | Compare independent observed outcomes with claimed success; count genuine success, false success, justified abstention and recovery separately. |
+| Continuity and shared state | Test whether common state and handover reduce human repair, without requiring disproportionate documentation or surveillance. |
+| Bounded delegation | Distinguish proposal, legitimate authorisation, execution and evidence; test revocation and aggregate constraints against equivalent conventional controls. |
+| Admission | Return generic supported findings through the Framework Findings process; retain local mechanics in the implementation and explicitly register unresolved gaps. |
+
+These are RC1 questions, not newly authorised canonical requirements. A simpler workflow may be preferable. Human dignity, accessibility, privacy and rights remain independent of measured performance. Section 2 onward provides the Foundation concepts needed to understand this direction.
+
+# 2. The mission comes first
 
 People, organisations and societies seek beneficial change in response to needs, opportunities, obligations or conditions. A mission gives that effort a purpose and an accountable direction. Technology, governance and architecture support the mission; they are not its purpose.
 
 The framework's aspiration is to create what is needed and make it accessible to those who need it. The relevant question is not how many services or controls exist but whether people receive justified, sustainable value. An objective should describe a change that can be assessed, while capabilities and actions are the means of producing it.
 
-# 2. The semantic core
+# 3. The semantic core
 
 Mission Framework owns the canonical vocabulary, Mission Loop, evidence and trust concepts, and governance rules for changes to the semantic core. Shared terminology helps humans, organisations and artificial systems communicate without confusing proposal, decision, action, evidence and outcome.
 
@@ -27,13 +44,13 @@ The canonical glossary is authoritative. This reading edition explains the relat
 | Decision, action and outcome | Accountable choice, execution and observed consequence |
 | Learning | Evidence-driven correction and return to reality |
 
-# 3. The Mission Loop
+# 4. The Mission Loop
 
 The canonical loop begins with reality, a need, opportunity, obligation or condition, mission, objective, capability and action. Observation becomes evidence; evidence supports or challenges claims and knowledge. Decisions lead to action, outcome and learning, returning again to reality. This is not a one-time waterfall; changes in observation, constraints and stakeholder needs can require reconsideration.
 
 The loop is useful precisely when reported state and observed consequence diverge. A completed ticket, valid signature or successful deployment message cannot alone establish that a capability works. A credible external observation may require reopening a previously accepted conclusion.
 
-# 4. Reality, evidence and uncertainty
+# 5. Reality, evidence and uncertainty
 
 The Reality Model recognises a gap between reality and all representations. Sensors, records, dashboards, documents and AI outputs give partial views under particular conditions. Observation capability, timing and limitations matter. Unknown does not mean absent; confidence does not establish correctness.
 
@@ -41,7 +58,7 @@ Document provenance, source perspective, measurement conditions, time of observa
 
 A model is corrigible. When credible evidence conflicts with it, revise the model or preserve the contradiction, rather than suppressing the evidence. Relevant participant testimony deserves proportionate evaluation; questions about how it should enter validation are candidates for review, not silent new definitions.
 
-# 5. Trust and governance
+# 6. Trust and governance
 
 Trust is purpose-relative justified reliance under stated conditions and consequences. An artefact with verifiable provenance may still be unsuitable for a particular decision. Evidence maturity, relevance and the actual capability of the observer matter. Trust does not mean uncritical acceptance.
 
@@ -49,13 +66,13 @@ Authority belongs to identifiable people or legitimate organisational roles. Mec
 
 The behavioural preamble's governing maxim is *Reality outranks agreement*. It encourages critical reasoning, verification, open uncertainty, correction, and appropriate alternatives. OP-001 governs substantive work with recovery of authoritative state, continuity and cross-repository impact checks. Read their current repository versions directly; this book is not a substitute.
 
-# 6. Continuity and independent verification
+# 7. Continuity and independent verification
 
 Engineering continuity preserves material mission state across context loss, replacement of actors and tool failures. It is not mere document volume. A new participant should recover what has been decided, what evidence supports it, what remains disputed and what should happen next without forcing people to narrate the entire history again.
 
 Independent outcome verification compares observed inputs and constraints with actual outputs through an explainable sufficiently independent control. A missing observation is not a pass. An apparent success contradicted by external state remains a finding requiring investigation. The scope of verification should reflect the stakes.
 
-# 7. The V2 research direction
+# 8. The V2 research direction
 
 Collaborative Intelligence investigates when grounded human–AI arrangements add measurable value over strong alternatives. Mission Framework provides the current semantic boundary for governed missions; it is not itself proof of an empirical hypothesis. Mission Platform supplies a proposed implementation and test environment. Separately governed reference missions may challenge the framework and report local evidence.
 
@@ -63,13 +80,13 @@ The RC1 research direction evaluates competence, shared state, dissent, learning
 
 The three-jurisdiction architecture is a research candidate, not a retrospective claim that the current repository map has already changed. The original Foundation reference history remains preserved.
 
-# 8. Change admission and publication
+# 9. Change admission and publication
 
 Reference observations may reveal generic improvements, ambiguity or conflict. The Framework Findings process documents observations separately from interpretations. Mission Core admission determines whether a proposal should clarify, revise, extend, reject, defer or remain implementation-specific. OP-001 requires assessment of downstream and upstream effects and independent verification after approved changes. Findings do not automatically change the framework.
 
 Publication Pipeline transforms reviewed Markdown into books, summaries, slides and web pages with source provenance. It cannot introduce normative meaning through attractive design or editorial compression. Preserve source fidelity, evidence limitations, architectural directions, and competing results. The public release of this editorial reading edition does not authorise any Foundation V2 semantic migration.
 
-# 9. Read and challenge the foundation
+# 10. Read and challenge the foundation
 
 This reading edition is for executives, architects, practitioners and researchers. Use the canonical source set and governance process for operational or semantic decisions. The V2 programme remains open to independent criticism and empirical demonstration. No claim of validated V2, universal synergy, or production readiness is made here.
 

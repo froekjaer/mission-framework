@@ -1,10 +1,10 @@
 {
-  "title": "Mission Framework",
+  "title": "Mission Framework V2",
   "role": "02 / Normative semantic foundation",
-  "status": "Foundation v1.0 / V2 RC1 research direction",
+  "status": "V2 RC1 — research candidate",
   "color": "#365ABB",
   "accent": "#A8BAFF",
-  "tagline": "From need to value",
+  "tagline": "Semantic foundations for accountable human–AI collaboration",
   "source": "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/README.md",
   "sources": [
     [
@@ -42,92 +42,92 @@
   ],
   "deck": [
     [
-      "From need to value",
-      "The mission is the real-world purpose",
+      "V2: accountable collaboration",
+      "From need to value, with testable collaboration mechanisms",
       [
         [
-          "Need",
-          "Identify the justified need or obligation."
+          "Shared purpose",
+          "Begin with legitimate need, mission and participant goals."
         ],
         [
-          "Mission",
-          "Set an accountable objective and required capability."
+          "Grounding",
+          "Preserve evidence, uncertainty, shared state and repair."
         ],
         [
-          "Outcome",
-          "Observe consequences and learn from evidence."
+          "Reality feedback",
+          "Verify outcomes independently; revise or preserve dissent."
         ]
       ]
     ],
     [
+      "Effective authority, not a click",
+      "Rights do not depend on productivity",
+      [
+        [
+          "Agenda control",
+          "People can change goals and see the resulting plan change."
+        ],
+        [
+          "Informed choice",
+          "Understand alternatives, uncertainties and consequences."
+        ],
+        [
+          "Right to refuse",
+          "Correction, refusal, exit and complaint must be exercisable."
+        ]
+      ]
+    ],
+    [
+      "Evidence must remain contestable",
       "Reality outranks agreement",
-      "The reality gap cannot be eliminated",
       [
         [
           "Observation",
-          "Record time, conditions and limitations."
+          "Record conditions, provenance, timing and limitations."
         ],
         [
-          "Evidence",
-          "Validate provenance and quality; preserve contradiction."
+          "Testimony",
+          "Integrity is not truth; preserve competing accounts."
         ],
         [
-          "Knowledge and decision",
-          "Make justified, revisable claims and accountable choices."
+          "Outcome",
+          "Distinguish reported success from independently verified effect."
         ]
       ]
     ],
     [
-      "The mission loop",
-      "Evidence feeds the next decision",
+      "The research-to-semantics loop",
+      "Established meaning is challenged, not silently replaced",
       [
         [
-          "Define",
-          "Reality, need, mission, objective and capability."
+          "CI research",
+          "Tests mechanisms against credible alternatives."
         ],
         [
-          "Observe and decide",
-          "Action, observation, evidence, knowledge and decision."
-        ],
-        [
-          "Act and learn",
-          "Outcome and learning return to reality."
-        ]
-      ]
-    ],
-    [
-      "Authority and trust",
-      "Justified reliance depends on purpose",
-      [
-        [
-          "Human accountability",
-          "Delegation remains bounded, revocable and traceable."
-        ],
-        [
-          "Challenge",
-          "Use independent checks appropriate to consequence."
-        ],
-        [
-          "Admission",
-          "Generic insights require Findings and semantic review."
-        ]
-      ]
-    ],
-    [
-      "V2 is a research direction",
-      "Foundation v1.0 remains authoritative",
-      [
-        [
-          "Research",
-          "CI asks whether the mechanisms add value."
+          "Framework",
+          "Reviews generic Findings and compatibility implications."
         ],
         [
           "Platform",
-          "Implementation can test and challenge the semantics."
+          "Returns implementation observations, failures and evidence."
+        ]
+      ]
+    ],
+    [
+      "RC1: what must be admitted",
+      "Foundation v1.0 remains canonical until formal decision",
+      [
+        [
+          "Candidates",
+          "Contestability, cumulative constraints and reality feedback."
         ],
         [
-          "Review",
-          "RC1 provides candidate questions, not new canonical definitions."
+          "Evidence gates",
+          "Independent tests, rights review and migration assessment."
+        ],
+        [
+          "Decision",
+          "Accept, revise, defer or reject through established governance."
         ]
       ]
     ]

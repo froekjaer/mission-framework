@@ -1,26 +1,26 @@
-# Executive summary
+# Mission Framework V2 — Executive summary
 
-**Foundation v1.0 / V2 RC1 research direction**
+**V2 RC1 — research candidate**
 
-A shared semantic and governance foundation for purposeful missions. Connect the needs of people and organisations with accountable decisions, evidence and observed outcomes.
+V2 connects purposeful missions with grounded collaborative episodes, meaningful human authority, contestable evidence and independent outcome verification. The candidate research layer challenges and tests the existing canonical semantics instead of silently replacing them.
 
-## What matters
+## What V2 proposes
 
-### Purpose before architecture
+### Grounded collaboration
 
-Begin with a justified need, opportunity, obligation or condition. Technology remains an instrument.
+Connect purpose, shared state, uncertainty, evidence, decisions and outcomes; measure repair and recovery instead of counting agreement.
 
-### Reality and evidence
+### Human authority and contestability
 
-Record what was observed, how and when; preserve uncertainty, provenance, contradiction and independent challenge.
+Make agenda control, informed choice, refusal, correction and exit exercisable; distinguish approval from effective influence.
 
-### Trust and accountability
+### Reality feedback and admission
 
-Authority is explicit, bounded and contestable. Normative meaning changes only through the established admission process.
+Independent observations and testimony may challenge mission claims; use Framework Findings to review generic changes before canonical admission.
 
-## Decision and limits
+## Status and decision
 
-No normative V2 adoption. The V2 programme is a research and project-alignment candidate. Further independent review and comparative evaluation are required before normative adoption, operational assurance or efficacy claims. Public editorial summary; canonical sources remain authoritative.
+RC1 • Candidate semantic direction. Foundation v1.0 remains canonical until formal admission. Independent review and comparative evaluation are required before normative adoption, operational assurance or efficacy claims.
 
 ## Sources
 

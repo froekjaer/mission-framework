@@ -1,24 +1,24 @@
 {
-  "title": "Mission Framework",
+  "title": "Mission Framework V2",
   "role": "02 / Normative semantic foundation",
   "color": "#365ABB",
   "accent": "#A8BAFF",
-  "tagline": "From need to value",
-  "status": "Foundation v1.0 / V2 RC1 research direction",
-  "foundation": "No normative V2 adoption",
-  "lead": "A shared semantic and governance foundation for purposeful missions. Connect the needs of people and organisations with accountable decisions, evidence and observed outcomes.",
+  "tagline": "Semantic foundations for accountable human–AI collaboration",
+  "status": "V2 RC1 — research candidate",
+  "foundation": "RC1 • Candidate semantic direction. Foundation v1.0 remains canonical until formal admission.",
+  "lead": "V2 connects purposeful missions with grounded collaborative episodes, meaningful human authority, contestable evidence and independent outcome verification. The candidate research layer challenges and tests the existing canonical semantics instead of silently replacing them.",
   "points": [
     [
-      "Purpose before architecture",
-      "Begin with a justified need, opportunity, obligation or condition. Technology remains an instrument."
+      "Grounded collaboration",
+      "Connect purpose, shared state, uncertainty, evidence, decisions and outcomes; measure repair and recovery instead of counting agreement."
     ],
     [
-      "Reality and evidence",
-      "Record what was observed, how and when; preserve uncertainty, provenance, contradiction and independent challenge."
+      "Human authority and contestability",
+      "Make agenda control, informed choice, refusal, correction and exit exercisable; distinguish approval from effective influence."
     ],
     [
-      "Trust and accountability",
-      "Authority is explicit, bounded and contestable. Normative meaning changes only through the established admission process."
+      "Reality feedback and admission",
+      "Independent observations and testimony may challenge mission claims; use Framework Findings to review generic changes before canonical admission."
     ]
   ],
   "sources": [
@@ -59,17 +59,17 @@
   "source_commit": "0347eeb0a8a86996f96a84aebea7de7a8a77b80e",
   "peers": [
     [
-      "Collaborative Intelligence",
+      "Collaborative Intelligence V2",
       "https://froekjaer.github.io/collaborative-intelligence/",
       "Research programme: questions, tests and evidence"
     ],
     [
-      "Mission Framework",
+      "Mission Framework V2",
       "https://froekjaer.github.io/mission-framework/",
       "Semantic and governance foundation"
     ],
     [
-      "Mission Platform",
+      "Mission Platform V2",
       "https://froekjaer.github.io/Mission-Platform/",
       "Implementation and experimental environment"
     ]
