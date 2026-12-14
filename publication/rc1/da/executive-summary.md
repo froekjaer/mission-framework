@@ -34,6 +34,10 @@ I Danmark bør forsøg bygge på eksisterende muligheder for deltid, fastholdels
 
 Foundation v1.0 forbliver kanonisk indtil formel godkendelse. Uafhængig kritik, registrerede sammenligninger, etik og effektmåling er nødvendige.
 
+## Dansk pilotoplæg
+
+[DK-PILOT-01: Deltagelse på egne præmisser](https://froekjaer.github.io/collaborative-intelligence/da/pilot/) foreslår syntetiske sikkerheds- og tilgængelighedstests først, derefter en særskilt godkendt gennemførlighedsafprøvning og uafhængig sammenligning med eksisterende dansk støtte. Ingen igangsættelse er godkendt.
+
 # Kilder og videre læsning
 
 - [Mission Framework Foundation](https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/README.md)
