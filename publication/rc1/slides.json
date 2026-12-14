@@ -1,0 +1,135 @@
+{
+  "title": "Mission Framework",
+  "role": "02 / Normative semantic foundation",
+  "status": "Foundation v1.0 / V2 RC1 research direction",
+  "color": "#365ABB",
+  "accent": "#A8BAFF",
+  "tagline": "From need to value",
+  "source": "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/README.md",
+  "sources": [
+    [
+      "Mission Framework Foundation",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/README.md"
+    ],
+    [
+      "Canonical glossary",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/GLOSSARY.md"
+    ],
+    [
+      "Reality Model",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/docs/REALITY_MODEL.md"
+    ],
+    [
+      "Evidence Model",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/docs/EVIDENCE_MODEL.md"
+    ],
+    [
+      "Framework Findings",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/docs/FRAMEWORK_FINDINGS.md"
+    ],
+    [
+      "Mission Core admission",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/docs/MISSION_CORE_ADMISSION.md"
+    ],
+    [
+      "Behavioural preamble",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/docs/operational/AI-BEHAVIOURAL-PREAMBLE.md"
+    ],
+    [
+      "Operational preamble",
+      "https://github.com/froekjaer/mission-framework/blob/0347eeb0a8a86996f96a84aebea7de7a8a77b80e/docs/operational/OP-001-Mission-Operational-Preamble.md"
+    ]
+  ],
+  "deck": [
+    [
+      "From need to value",
+      "The mission is the real-world purpose",
+      [
+        [
+          "Need",
+          "Identify the justified need or obligation."
+        ],
+        [
+          "Mission",
+          "Set an accountable objective and required capability."
+        ],
+        [
+          "Outcome",
+          "Observe consequences and learn from evidence."
+        ]
+      ]
+    ],
+    [
+      "Reality outranks agreement",
+      "The reality gap cannot be eliminated",
+      [
+        [
+          "Observation",
+          "Record time, conditions and limitations."
+        ],
+        [
+          "Evidence",
+          "Validate provenance and quality; preserve contradiction."
+        ],
+        [
+          "Knowledge and decision",
+          "Make justified, revisable claims and accountable choices."
+        ]
+      ]
+    ],
+    [
+      "The mission loop",
+      "Evidence feeds the next decision",
+      [
+        [
+          "Define",
+          "Reality, need, mission, objective and capability."
+        ],
+        [
+          "Observe and decide",
+          "Action, observation, evidence, knowledge and decision."
+        ],
+        [
+          "Act and learn",
+          "Outcome and learning return to reality."
+        ]
+      ]
+    ],
+    [
+      "Authority and trust",
+      "Justified reliance depends on purpose",
+      [
+        [
+          "Human accountability",
+          "Delegation remains bounded, revocable and traceable."
+        ],
+        [
+          "Challenge",
+          "Use independent checks appropriate to consequence."
+        ],
+        [
+          "Admission",
+          "Generic insights require Findings and semantic review."
+        ]
+      ]
+    ],
+    [
+      "V2 is a research direction",
+      "Foundation v1.0 remains authoritative",
+      [
+        [
+          "Research",
+          "CI asks whether the mechanisms add value."
+        ],
+        [
+          "Platform",
+          "Implementation can test and challenge the semantics."
+        ],
+        [
+          "Review",
+          "RC1 provides candidate questions, not new canonical definitions."
+        ]
+      ]
+    ]
+  ]
+}
