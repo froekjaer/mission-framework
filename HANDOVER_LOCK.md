@@ -131,6 +131,20 @@ These are assumptions, not verified requirements. Challenge them when evidence o
 
 Add new entries at the top. Do not erase history merely because a decision changes; record the superseding decision and why. / Tilføj nye poster øverst. Slet ikke historik alene fordi en beslutning ændres; registrér den nye beslutning og hvorfor den erstatter den tidligere.
 
+### 2026-12-19 — Proposed behavioural profile: curiosity, wonder, initiative and persistence
+
+**Contributor / Bidragyder:** ChatGPT (draft); Peter Froekjaer (accountable reviewer).
+
+**Changed / Ændret:** Proposed version 1.2 of the existing behavioural preamble, retaining all prior principles and adding observable behaviours for consequential unasked questions, surprising/missing evidence, authorised next steps and bounded alternative investigation. High defaults for active missions are proposed, not model sampling settings or authority grants. The compact loader is updated in the same proposal.
+
+**Evidence / Evidens:** Mission PA task `911bec7b-5344-4368-9a89-8dbd42c47223` records task revisions missed by polling, claimed status without execution proof, and synthetic versus real provider wake tests. These are examples motivating the proposal; no assertion that the production implementation is complete.
+
+**State / Tilstand:** Draft branch `docs/curiosity-and-wonder-v1.2`, pending accountable review; no main merge or production change.
+
+**OP-001 Step 7:** Relevant downstream scope includes Mission PA, Mission Resilience, agent custom-instruction loaders and framework publications. Assessment and propagation remain an unresolved work-track under the same Mission PA task (Muse coordination, Peter accountable); identify authoritative dependent copies, review operational acceptance examples and update only after framework approval. No claim that all branches or copies have been reconciled.
+
+**Next / Næste:** Review proposed defaults and boundaries, independently assess against existing governance and real agent behaviour, then propagate approved revision. Hold all existing security, budget and production gates.
+
 ### 2026-12-11 — HANDOVER_LOCK.md created for Mission Framework
 
 **Contributor / Bidragyder:** Muse + Peter Froekjaer (decision authority)
